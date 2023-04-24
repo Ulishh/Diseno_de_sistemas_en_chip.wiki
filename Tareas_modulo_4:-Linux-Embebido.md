@@ -15,6 +15,7 @@ Como se mencionó anteriormente, para realizar esta práctica, fue necesario rea
 El monitor, teclado y mouse, los ocupamos para poder ver el sistema de la Raspberry Pi, en la cual, después de entrar, podemos cargar y correr archivos por medio de la memoria micro SD.
 En el caso para esta actividad la conexión entre el Arduino y las RaspBerry se realiza mediante conexión USB(COM) esto con tal de evitar problemas de compatibilidad entre ambos sistemas embebidos, esto debido a la diferencia de voltajes que cada una de estas placas usa para sus puertos GPIO.
 Se utiliza también una tarjeta Arduino Mega para mandar datos por el serial con un código que se realiza en arduino, para que al conectarlo a la raspberry por medio del puerto USB, este pueda leer e imprimir los datos que recibe por el puerto UART con un código que se realiza en python.
+
 ![image](https://user-images.githubusercontent.com/105245957/234018273-648fff06-8978-44c0-ac13-e2c7706f4d4d.png)
 
 
