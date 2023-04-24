@@ -3,6 +3,7 @@
 Raspberry y UART
 
 Introducción
+
 Para esta actividad se nos pide establecer una comunicación UART entre una RaspBerry y un Arduino a través de uno de los puertos USB de la RaspBerry con el objetivo que el arduino sea capaz de enviar 7 mensajes a través del protocolo de comunicación UART que deben ser recibidos y desplegados en la terminal de la RaspBerry .
 
 Desarrollo
