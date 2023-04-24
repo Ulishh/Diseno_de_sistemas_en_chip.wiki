@@ -34,7 +34,8 @@ Este código en python se utiliza para desplegar en la terminal los mensajes env
 Resultados
 ![image](https://user-images.githubusercontent.com/105245957/234018710-de60d7f4-c6b5-476b-8d5c-28d6608274ec.png)
 
-Conclusión 
+Conclusión:
+ 
 Podemos concluir que los protocolos de comunicación como lo puede ser UART son de gran ayuda para establecer comunicación con una variedad de dispositivos, que pueden incluso no compartir el mismo voltaje entre sus pines de comunicación o que difieran en la lógica del controlador, siendo de gran utilidad en este caso para poder comunicar un Arduino Mega y una RaspBerry y enviar 7 mensajes a través de una comunicación serial entre ambos.
 Podemos extrapolar este tipo de usos para infinidad de dispositivos, que como mencionamos anteriormente, no requieren de ni siquiera compartir la misma arquitectura para establecer comunicación y de esta manera aprovechar las ventajas que cada arquitectura o estándar posee dependiendo de la aplicación para la que se requiera.
 
@@ -42,6 +43,7 @@ Podemos extrapolar este tipo de usos para infinidad de dispositivos, que como me
 # 2.- Raspberry y I2C
 
 Introducción
+
 Continuando con la actividad de comunicación mediante UART, en esta actividad se trabajara con el protocolo de comunicación I2C con el objetivo de desplegar texto en una pantalla OLED de 128x64, para esto se requiere trabajar de manera síncrona con ambos protocolos de comunicación ya que se requiere de la comunicación del Arduino con la RaspBerry y la comunicación de la RaspBerry con la pantalla OLED.
 El objetivo de esta actividad es desplegar en la pantalla el nombre de los integrantes del equipo, así como tras un pequeño delay, recibir mensajes de la Arduino mediante la comunicación UART y también ser desplegados en la pantalla.
 Desarrollo
@@ -81,5 +83,6 @@ Video de funcionamiento:
 
 
 
-Conclusión
+Conclusión:
+
 Esta actividad nos ayudó a implementar diversos protocolos de comunicación entre diversos dispositivos y periféricos, como lo son el Arduino, la RaspBerry y la pantalla OLED para poder desplegar en la pantalla los mensajes requeridos, en nuestro caso los nombres de los integrantes del equipo, así como los 7 mensajes transmitidos por el Arduino a la RaspBerry, utilizando el mismo proceso descrito en la actividad anterior aunado a la comunicación por I2C con el display. Para esto se utilizaron los puertos designados en la RaspBerry designados para este tipo de comunicaciones, así como requirió de la soldadura de los pines en el display para su funcionamiento. Al final fue una actividad muy completa que involucra aplicar los conocimientos adquiridos en este bloque y los anteriores de la carrera en cuanto a escritura de código y protocolos de comunicación entre dispositivos.
