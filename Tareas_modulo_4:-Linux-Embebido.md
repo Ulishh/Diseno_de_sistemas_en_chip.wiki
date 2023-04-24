@@ -1,6 +1,6 @@
-# Raspberry y UART
+# 1.- Raspberry y UART
 Reporte
 
 
-# Raspberry y I2C
+# 2.- Raspberry y I2C
 Reporte
