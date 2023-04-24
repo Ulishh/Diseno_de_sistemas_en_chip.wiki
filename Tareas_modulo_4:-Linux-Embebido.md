@@ -47,7 +47,9 @@ Introducción
 
 Continuando con la actividad de comunicación mediante UART, en esta actividad se trabajara con el protocolo de comunicación I2C con el objetivo de desplegar texto en una pantalla OLED de 128x64, para esto se requiere trabajar de manera síncrona con ambos protocolos de comunicación ya que se requiere de la comunicación del Arduino con la RaspBerry y la comunicación de la RaspBerry con la pantalla OLED.
 El objetivo de esta actividad es desplegar en la pantalla el nombre de los integrantes del equipo, así como tras un pequeño delay, recibir mensajes de la Arduino mediante la comunicación UART y también ser desplegados en la pantalla.
+
 Desarrollo
+
 Como se mencionó anteriormente, para realizar esta práctica, fue necesario realizar prácticas para aprender a utilizar una RaspBerry Pi, un Arduino Mega y se utilizaron los siguientes periféricos para las conexiones correspondientes. 
 
 ![image](https://user-images.githubusercontent.com/105245957/234027545-29881763-c959-4e6b-884b-b7853cb96e2f.png)
