@@ -97,4 +97,5 @@ En esta actividad se trabajó con Qt Design para la elaboración de una interfaz
 
 Desarrollo
 Se empezó con el diseño de la interfaz con el uso de [Qt Designer](https://build-system.fman.io/qt-designer-download) con tal de facilitar el diseño e implementación de las líneas de texto, pushbotton y etiquetas, obteniendo esto como resultado final:
+![image](https://user-images.githubusercontent.com/127231224/234738131-cfbd98d4-2e84-455a-b152-39dc144762a0.png)
 
