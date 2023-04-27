@@ -121,6 +121,11 @@ Por último el código que configura y muestra la Interfaz Gráfica para ser des
 Resultado:
 
 ![image](https://user-images.githubusercontent.com/127231224/234742433-95cabeb3-86b5-4c69-9db5-c4f87176bc46.png)
+
 ![image](https://user-images.githubusercontent.com/127231224/234742461-46e73774-ea29-47eb-bcd1-a456553cff4e.png)
 ![image](https://user-images.githubusercontent.com/127231224/234742521-68b24f95-e4bc-4fff-85db-1bf29aae9f95.png)
 
+Conclusión:
+
+Herramientas como Qt Designer y el uso de lenguajes de programación de alto nivel como Python, facilitan en gran medida la realización de un programa con una interfaz gráfica más intuitiva para el usuario, en lugar de ingresar datos por la terminal, sino más bien en una ventana emergente que indica de mejor manera que es lo que es espera del usuario, permitiendo incluso arrogar directamente el resultado de dicho programa.
+Sin duda las interfaces gráficas han ayudado al área de computación a volverse más mainstream y que alcance la mayor cantidad de usuarios posibles, desde niños pequeños hasta adultos mayores, ya que vuelve la interacción mucho más lógica y accesible, imagina tener que controlar todo por consolo como en las primeras décadas de computación del siglo pasado, sin duda desincentivaría a millones de personas a utilizar este tipo de tecnologías computacionales y se dejarían para uso de usuarios más experimentados en el tema. De ahí la importancia de sistemas operativos como Windows y MacOS con sus interfaces gráficas mucho más interactivas y lógicas.
