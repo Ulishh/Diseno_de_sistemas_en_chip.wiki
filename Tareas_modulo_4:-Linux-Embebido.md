@@ -89,3 +89,7 @@ Video de funcionamiento:
 Conclusión:
 
 Esta actividad nos ayudó a implementar diversos protocolos de comunicación entre diversos dispositivos y periféricos, como lo son el Arduino, la RaspBerry y la pantalla OLED para poder desplegar en la pantalla los mensajes requeridos, en nuestro caso los nombres de los integrantes del equipo, así como los 7 mensajes transmitidos por el Arduino a la RaspBerry, utilizando el mismo proceso descrito en la actividad anterior aunado a la comunicación por I2C con el display. Para esto se utilizaron los puertos designados en la RaspBerry designados para este tipo de comunicaciones, así como requirió de la soldadura de los pines en el display para su funcionamiento. Al final fue una actividad muy completa que involucra aplicar los conocimientos adquiridos en este bloque y los anteriores de la carrera en cuanto a escritura de código y protocolos de comunicación entre dispositivos.
+
+# PyQt y el diseño de interfaz gráfica
+Introducción
+En esta actividad se trabajó con Qt Design para la elaboración de una interfaz gráfica que se integrara con un programa de Phyton capaz de leer tres entradas del usuario y analizar la cantidad de vocales y consonantes en el texto. 
