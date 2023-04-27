@@ -112,7 +112,8 @@ Ejemplo del código de interfaz gráfica en Python:
 Posteriormente se declaró la función **.analizar()** la cual va a ser la encargada de leer los valores dentro de los editores de línea y de texto, crear el archivo .txt, realizar la cuenta de vocales y consonantes, así como de escribir dentro del archivo creado.
 El código implementado se muestra a continuación:
 
-![image](https://user-images.githubusercontent.com/127231224/234741780-68dd8610-4360-4c15-a8ce-284bdaf87189.png)
+![image](https://user-images.githubusercontent.com/127231224/234747138-c20e20ae-98eb-466b-973d-c26cab71a875.png)
+
 
 Por último el código que configura y muestra la Interfaz Gráfica para ser desplegada por Windows.
 
@@ -120,7 +121,7 @@ Por último el código que configura y muestra la Interfaz Gráfica para ser des
 
 Resultado:
 
-![image](https://user-images.githubusercontent.com/127231224/234742433-95cabeb3-86b5-4c69-9db5-c4f87176bc46.png)
+![image](https://user-images.githubusercontent.com/127231224/234747017-5e7dc996-18c3-41a0-a7eb-c9a1892fb19d.png)
 
 ![image](https://user-images.githubusercontent.com/127231224/234742461-46e73774-ea29-47eb-bcd1-a456553cff4e.png)
 ![image](https://user-images.githubusercontent.com/127231224/234742521-68b24f95-e4bc-4fff-85db-1bf29aae9f95.png)
