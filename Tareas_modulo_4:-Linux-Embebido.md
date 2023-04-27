@@ -96,4 +96,5 @@ Introducción
 En esta actividad se trabajó con Qt Design para la elaboración de una interfaz gráfica que se integrara con un programa de Phyton capaz de leer tres entradas del usuario y analizar la cantidad de vocales y consonantes en el texto.
 
 Desarrollo
-Se empezó con el diseño de la interfaz con el uso de [Qt Designer]https://build-system.fman.io/qt-designer-download
+Se empezó con el diseño de la interfaz con el uso de [Qt Designer](https://build-system.fman.io/qt-designer-download) con tal de facilitar el diseño e implementación de las líneas de texto, pushbotton y etiquetas, obteniendo esto como resultado final:
+
