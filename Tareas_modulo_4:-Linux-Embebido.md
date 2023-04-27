@@ -93,7 +93,7 @@ Esta actividad nos ayudó a implementar diversos protocolos de comunicación ent
 # 3.- PyQt y el diseño de interfaz gráfica
 Introducción
 
-En esta actividad se trabajó con Qt Design para la elaboración de una interfaz gráfica que se integrara con un programa de Phyton capaz de leer tres entradas del usuario y analizar la cantidad de vocales y consonantes en el texto.
+En esta actividad se trabajó con Qt Design para la elaboración de una interfaz gráfica que se integrara con un programa de Phyton capaz de leer tres entradas del usuario (nombre del archivo, texto y líneas de texto), siendo capaz de mostrar la cantidad de vocales y consonantes, y posteriormente escribir el texto en un archivo .txt espcíficado.
 
 Desarrollo
 
@@ -128,4 +128,4 @@ Resultado:
 Conclusión:
 
 Herramientas como Qt Designer y el uso de lenguajes de programación de alto nivel como Python, facilitan en gran medida la realización de un programa con una interfaz gráfica más intuitiva para el usuario, en lugar de ingresar datos por la terminal, sino más bien en una ventana emergente que indica de mejor manera que es lo que es espera del usuario, permitiendo incluso arrogar directamente el resultado de dicho programa.
-Sin duda las interfaces gráficas han ayudado al área de computación a volverse más mainstream y que alcance la mayor cantidad de usuarios posibles, desde niños pequeños hasta adultos mayores, ya que vuelve la interacción mucho más lógica y accesible, imagina tener que controlar todo por consolo como en las primeras décadas de computación del siglo pasado, sin duda desincentivaría a millones de personas a utilizar este tipo de tecnologías computacionales y se dejarían para uso de usuarios más experimentados en el tema. De ahí la importancia de sistemas operativos como Windows y MacOS con sus interfaces gráficas mucho más interactivas y lógicas.
+Sin duda las interfaces gráficas han ayudado al área de computación a volverse más mainstream y que alcance la mayor cantidad de usuarios posibles, desde niños pequeños hasta adultos mayores, ya que vuelve la interacción mucho más lógica y accesible, imagina tener que controlar todo por consolo como en las primeras décadas de computación del siglo pasado, sin duda desincentivaría a millones de personas a utilizar este tipo de tecnologías computacionales y se dejarían para uso de usuarios más experimentados en el tema. De ahí la importancia de sistemas operativos como Windows y MacOS con sus interfaces gráficas mucho más intuitivas y lógicas.
