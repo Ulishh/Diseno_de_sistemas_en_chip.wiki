@@ -114,4 +114,13 @@ El código implementado se muestra a continuación:
 
 ![image](https://user-images.githubusercontent.com/127231224/234741780-68dd8610-4360-4c15-a8ce-284bdaf87189.png)
 
+Por último el código que configura y muestra la Interfaz Gráfica para ser desplegada por Windows.
+
+![image](https://user-images.githubusercontent.com/127231224/234742085-01ec9bb4-9ac8-4059-84b0-cbe8a4c9d9c3.png)
+
+Resultado:
+
+![image](https://user-images.githubusercontent.com/127231224/234742433-95cabeb3-86b5-4c69-9db5-c4f87176bc46.png)
+![image](https://user-images.githubusercontent.com/127231224/234742461-46e73774-ea29-47eb-bcd1-a456553cff4e.png)
+![image](https://user-images.githubusercontent.com/127231224/234742521-68b24f95-e4bc-4fff-85db-1bf29aae9f95.png)
 
