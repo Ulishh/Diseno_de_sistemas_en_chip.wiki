@@ -92,6 +92,7 @@ Esta actividad nos ayudó a implementar diversos protocolos de comunicación ent
 
 # 3.- PyQt y el diseño de interfaz gráfica
 Introducción
+
 En esta actividad se trabajó con Qt Design para la elaboración de una interfaz gráfica que se integrara con un programa de Phyton capaz de leer tres entradas del usuario y analizar la cantidad de vocales y consonantes en el texto.
 
 Desarrollo
