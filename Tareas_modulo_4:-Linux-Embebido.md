@@ -126,6 +126,8 @@ Resultado:
 ![image](https://user-images.githubusercontent.com/127231224/234742461-46e73774-ea29-47eb-bcd1-a456553cff4e.png)
 ![image](https://user-images.githubusercontent.com/127231224/234742521-68b24f95-e4bc-4fff-85db-1bf29aae9f95.png)
 
+Link de descarga:
+[Archivo python](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/blob/main/interfaz_grafica_1.py)
 Conclusión:
 
 Herramientas como Qt Designer y el uso de lenguajes de programación de alto nivel como Python, facilitan en gran medida la realización de un programa con una interfaz gráfica más intuitiva para el usuario, en lugar de ingresar datos por la terminal, sino más bien en una ventana emergente que indica de mejor manera que es lo que es espera del usuario, permitiendo incluso arrogar directamente el resultado de dicho programa.
