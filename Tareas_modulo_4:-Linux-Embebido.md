@@ -96,6 +96,22 @@ Introducción
 En esta actividad se trabajó con Qt Design para la elaboración de una interfaz gráfica que se integrara con un programa de Phyton capaz de leer tres entradas del usuario y analizar la cantidad de vocales y consonantes en el texto.
 
 Desarrollo
-Se empezó con el diseño de la interfaz con el uso de [Qt Designer](https://build-system.fman.io/qt-designer-download) con tal de facilitar el diseño e implementación de las líneas de texto, pushbotton y etiquetas, obteniendo esto como resultado final:
+
+Se empezó con el diseño de la interfaz con el uso de [Qt Designer](https://build-system.fman.io/qt-designer-download) con tal de facilitar el diseño e implementación de las líneas de texto, push button y etiquetas, obteniendo como resultado final la siguiente interfaz:
+
 ![image](https://user-images.githubusercontent.com/127231224/234738131-cfbd98d4-2e84-455a-b152-39dc144762a0.png)
+
+Una vez teniendo el archivo con extensión .ui se utilizó el comando 
+**pyuic.exe -x [Nombre_archivo].ui -o [Nombre_archivo].py** 
+para hacer la conversión a un archivo python y así poder ser importado a nuestro programa.
+Ejemplo del código de interfaz gráfica en Python:
+
+![image](https://user-images.githubusercontent.com/127231224/234739574-de63a514-cfc7-48d9-b243-a44ba911d944.png)
+![image](https://user-images.githubusercontent.com/127231224/234739664-4dcef7d7-0d31-4e4d-b3bf-8c9435297f8b.png)
+
+Posteriormente se declaró la función **.analizar()** la cual va a ser la encargada de leer los valores dentro de los editores de línea y de texto, crear el archivo .txt, realizar la cuenta de vocales y consonantes, así como de escribir dentro del archivo creado.
+El código implementado se muestra a continuación:
+
+![image](https://user-images.githubusercontent.com/127231224/234741780-68dd8610-4360-4c15-a8ce-284bdaf87189.png)
+
 
