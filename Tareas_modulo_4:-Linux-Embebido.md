@@ -99,7 +99,13 @@ Instalación de paquetería: [Link](https://github.com/Ulishh/Diseno_de_sistemas
 
 Desarrollo
 
-Se empezó con el diseño de la interfaz con el uso de [Qt Designer](https://build-system.fman.io/qt-designer-download) con tal de facilitar el diseño e implementación de las líneas de texto, push button y etiquetas, obteniendo como resultado final la siguiente interfaz:
+Se empezó con el diseño de la interfaz con el uso de [Qt Designer](https://build-system.fman.io/qt-designer-download) con tal de facilitar el diseño e implementación de las líneas de texto, push button y etiquetas, como se muestra a continuación:
+
+<img width="960" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/d32da228-a24a-4957-a0c8-6c8fefa9d582">
+
+Luego convertimos el archivo ui que genero Qt Designer a un archivo de python con el comando "pyuic5 -x nombre_archivo.ui -o nombre_archivo.py" 
+
+Como resultado final obtenemos la siguiente interfaz corriendolo como un codigo en python:
 
 ![image](https://user-images.githubusercontent.com/127231224/234738131-cfbd98d4-2e84-455a-b152-39dc144762a0.png)
 
