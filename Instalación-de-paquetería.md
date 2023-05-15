@@ -10,3 +10,8 @@ Para la instalación es necesario correr el siguiente comando:
 Para convertir un archivo con la extensión .ui utilizada en QtDesigner se utiliza la siguiente línea de comando:
 
 `pyuic5 -x [Nombre_archivo].ui -o [Nombre_archivo].py`
+
+# Instalación PyGame
+Para correr el videojuego es necesario instalar la libreria PyGame con el siguiente comando:
+
+`sudo apt-get install python-pygame`
