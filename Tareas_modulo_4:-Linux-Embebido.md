@@ -95,6 +95,8 @@ Introducción
 
 En esta actividad se trabajó con Qt Design para la elaboración de una interfaz gráfica que se integrara con un programa de Phyton capaz de leer tres entradas del usuario (nombre del archivo, texto y líneas de texto), siendo capaz de mostrar la cantidad de vocales y consonantes, y posteriormente escribir el texto en un archivo .txt espcíficado.
 
+Instalación de paquetería: [Link](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/wiki/Instalación-de-paquetería)
+
 Desarrollo
 
 Se empezó con el diseño de la interfaz con el uso de [Qt Designer](https://build-system.fman.io/qt-designer-download) con tal de facilitar el diseño e implementación de las líneas de texto, push button y etiquetas, obteniendo como resultado final la siguiente interfaz:
