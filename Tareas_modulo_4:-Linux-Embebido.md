@@ -152,7 +152,9 @@ De igual manera, de sarrollamos un código en python, donde agregamos la librer�
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/93226162/027e92b3-bf22-44e0-b027-3d65c071a920)
 
 Resultados: 
-Como resultados, tenemos un videojuego iteractivo, con un fondo estético y una animación que se va moviendo por la pantalla, como vemos en la siguiente imagen
+Como resultados, tenemos un videojuego iteractivo, con un fondo estético y una animación que se va moviendo por la pantalla, como vemos en la siguiente imagen.
+![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/93226162/d81bccf6-ee5d-4247-897e-93f5edb5fd2c)
+
 
 Conclusión: 
 En esta actividad aprendimos a generar una interfás interactiva con sonido por medio del desarrollo de un videojiego utilizando un código realizado con Python, de tal manera que corra de manera correcta al momento de pasarlo a la raspberry.
