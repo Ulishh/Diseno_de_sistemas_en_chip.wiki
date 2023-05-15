@@ -156,6 +156,9 @@ Resultados:
 Como resultados, tenemos un videojuego iteractivo, con un fondo estético y una animación que se va moviendo por la pantalla, como vemos en la siguiente imagen.
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/93226162/d81bccf6-ee5d-4247-897e-93f5edb5fd2c)
 
+Video: 
+https://drive.google.com/file/d/1ltpHrLk2gHZUgMLawQ1tcnHq7vxEbEpw/view?usp=sharing
+
 
 Conclusión: 
 
