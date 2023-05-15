@@ -141,7 +141,7 @@ En esta actividad se realizó un programa en python que despliega una animación
 Esta actividad nos enseña a generar interfases interactiva, como lo es un videojuego con el uso de python y una raspberry pi, que es con lo que hemos estado trabajando.
 
 Desarollo: 
-Dado que el mini videojuego debería de correr dentro de las Raspberry pi, se ocupan las siguientes herramientas: monitor, ratón, teclado, memoria micro, pasoberry pi con su cargador.
+Dado que el mini videojuego deberá de correr dentro de las RaspBerry Pi, se ocupan las siguientes herramientas: monitor, ratón, teclado, memoria micro, RaspBerry Pi con su cargador.
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/93226162/7941170b-ba39-4aeb-b9aa-1efb13c851bf)
 De igual manera, de sarrollamos un código en python, donde agregamos la librería adecuada de pygame para el código y exportamos los archivos de sonidos correspondientes. 
 - Código py: 
@@ -152,9 +152,11 @@ De igual manera, de sarrollamos un código en python, donde agregamos la librer�
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/93226162/027e92b3-bf22-44e0-b027-3d65c071a920)
 
 Resultados: 
+
 Como resultados, tenemos un videojuego iteractivo, con un fondo estético y una animación que se va moviendo por la pantalla, como vemos en la siguiente imagen.
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/93226162/d81bccf6-ee5d-4247-897e-93f5edb5fd2c)
 
 
 Conclusión: 
-En esta actividad aprendimos a generar una interfás interactiva con sonido por medio del desarrollo de un videojiego utilizando un código realizado con Python, de tal manera que corra de manera correcta al momento de pasarlo a la raspberry.
+
+En esta actividad aprendimos a generar una interfáz interactiva con sonido por medio del desarrollo de un videojuego utilizando un código realizado con Python, de tal manera que corra de manera correcta al momento de pasarlo a la RaspBerry.
