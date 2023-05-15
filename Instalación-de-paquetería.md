@@ -15,3 +15,8 @@ Para convertir un archivo con la extensión .ui utilizada en QtDesigner se utili
 Para correr el videojuego es necesario instalar la libreria PyGame con el siguiente comando:
 
 `sudo apt-get install python-pygame`
+
+# Instalación Eyed3D
+Ejecutar el siguiente código en terminal:
+`pip install eyeD3`
+`pip install eyeD3`
