@@ -7,4 +7,6 @@ Para la instalación es necesario correr el siguiente comando:
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/06a69671-0afd-4620-8959-d0b4b7c46a7b)
 
 # Conversión de archivos .ui a .py
+Para convertir un archivo con la extensión .ui utilizada en QtDesigner se utiliza la siguiente línea de comando:
+
 `pyuic5 -x [Nombre_archivo].ui -o [Nombre_archivo].py`
