@@ -137,4 +137,11 @@ Sin duda las interfaces gráficas han ayudado al área de computación a volvers
 # PyGame
 
 Introducción:
-En esta actividad se realizó un programa en python que despliega una animación de 800x800, donde dos objetos se desplazan horizontal y verticalmente, en este se emplean dos efectos sonoros, uno para hit
+En esta actividad se realizó un programa en python que despliega una animación de 800x800, donde dos objetos se desplazan horizontal y verticalmente, en este se emplean dos efectos sonoros; 
+Esta actividad nos enseña a generar interfases interactiva, como lo es un videojuego con el uso de python y una raspberry pi, que es con lo que hemos estado trabajando.
+
+Desarollo: 
+
+Resultados: 
+
+Conclusión: 
