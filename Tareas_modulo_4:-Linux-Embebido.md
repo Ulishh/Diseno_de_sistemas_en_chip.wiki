@@ -134,7 +134,7 @@ Conclusión:
 Herramientas como Qt Designer y el uso de lenguajes de programación de alto nivel como Python, facilitan en gran medida la realización de un programa con una interfaz gráfica más intuitiva para el usuario, en lugar de ingresar datos por la terminal, sino más bien en una ventana emergente que indica de mejor manera que es lo que es espera del usuario, permitiendo incluso arrogar directamente el resultado de dicho programa.
 Sin duda las interfaces gráficas han ayudado al área de computación a volverse más mainstream y que alcance la mayor cantidad de usuarios posibles, desde niños pequeños hasta adultos mayores, ya que vuelve la interacción mucho más lógica y accesible, imagina tener que controlar todo por consolo como en las primeras décadas de computación del siglo pasado, sin duda desincentivaría a millones de personas a utilizar este tipo de tecnologías computacionales y se dejarían para uso de usuarios más experimentados en el tema. De ahí la importancia de sistemas operativos como Windows y MacOS con sus interfaces gráficas mucho más intuitivas y lógicas.
 
-# PyGame
+# 4.- PyGame
 
 Introducción:
 En esta actividad se realizó un programa en python que despliega una animación de 800x800, donde dos objetos se desplazan horizontal y verticalmente, en este se emplean dos efectos sonoros; 
