@@ -1,3 +1,7 @@
 # Instalación de qttools5
 Para la instalación es necesario correr el siguiente comando:
+
 `sudo apt-get install qttools5-dev-tools`
+
+# Instalación de PyQt5
+![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/06a69671-0afd-4620-8959-d0b4b7c46a7b)
