@@ -140,6 +140,8 @@ Introducción:
 En esta actividad se realizó un programa en python que despliega una animación de 800x800, donde dos objetos se desplazan horizontal y verticalmente, en este se emplean dos efectos sonoros; 
 Esta actividad nos enseña a generar interfases interactiva, como lo es un videojuego con el uso de python y una raspberry pi, que es con lo que hemos estado trabajando.
 
+Instalación de paquetería: [Link](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/wiki/Instalación-de-paquetería)
+
 Desarollo: 
 Dado que el mini videojuego deberá de correr dentro de las RaspBerry Pi, se ocupan las siguientes herramientas: monitor, ratón, teclado, memoria micro, RaspBerry Pi con su cargador.
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/93226162/7941170b-ba39-4aeb-b9aa-1efb13c851bf)
