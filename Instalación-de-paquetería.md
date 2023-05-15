@@ -18,5 +18,5 @@ Para correr el videojuego es necesario instalar la libreria PyGame con el siguie
 
 # Instalación Eyed3D
 Ejecutar el siguiente código en terminal:
-`pip install eyeD3`
+`pip install eyeD3` ó
 `sudo apt-get install eyed3`
