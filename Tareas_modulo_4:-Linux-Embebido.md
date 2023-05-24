@@ -169,6 +169,7 @@ Como resultados, tenemos un videojuego iteractivo, con un fondo estético y una 
 Video: 
 https://drive.google.com/file/d/1ltpHrLk2gHZUgMLawQ1tcnHq7vxEbEpw/view?usp=sharing
 
+Una copia de este videojuego puede ser descargado utilizando el siguiente link: [Juego](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/blob/main/Juego_PacificRim.zip)
 
 Conclusión: 
 
