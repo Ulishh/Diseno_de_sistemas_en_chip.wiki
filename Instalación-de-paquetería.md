@@ -1,3 +1,6 @@
+# instalacion de Serial para Python
+Escribir en consola: `pip install pyserial`
+
 # Instalación de qttools5
 Para la instalación es necesario correr el siguiente comando:
 
