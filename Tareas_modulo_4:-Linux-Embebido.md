@@ -123,7 +123,7 @@ El código implementado se muestra a continuación:
 ![image](https://user-images.githubusercontent.com/127231224/234747138-c20e20ae-98eb-466b-973d-c26cab71a875.png)
 
 
-Por último el código que configura y muestra la Interfaz Gráfica para ser desplegada por Windows.
+Por último el código que configura y muestra la Interfaz Gráfica para ser desplegada por la ventana creada.
 
 ![image](https://user-images.githubusercontent.com/127231224/234742085-01ec9bb4-9ac8-4059-84b0-cbe8a4c9d9c3.png)
 
