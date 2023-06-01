@@ -67,6 +67,7 @@ Como se puede visualizar en las imágenes, se muestran los Pinout de la pantalla
 Código Arduino:
 
 ![image](https://user-images.githubusercontent.com/105245957/234027773-44dbdf5d-a858-4e74-8612-65642000cdc7.png)
+
 Antes de correr el codigo de python se debe verificar que la pantalla oled este siendo detectada por la raspberry, por lo que se corre el siguiente codigo en terminal
 
 <img width="380" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/e1d79308-1b5f-4bc3-9e28-d02265e57688">
