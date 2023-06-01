@@ -67,8 +67,15 @@ Como se puede visualizar en las imágenes, se muestran los Pinout de la pantalla
 Código Arduino:
 
 ![image](https://user-images.githubusercontent.com/105245957/234027773-44dbdf5d-a858-4e74-8612-65642000cdc7.png)
+Antes de correr el codigo de python se debe verificar que la pantalla oled este siendo detectada por la raspberry, por lo que se corre el siguiente codigo en terminal
 
-Este código se utiliza para establecer la comunicación serial entre el Arduino y la RaspBerry Pi, primero establece la velocidad de transmisión de datos o baudios a los cuales se comunican ambos dispositivos en la función setup() como se requiere en el protocolo UART para finalmente mandar los 7 mensajes arbitrarios en la función loop utilizando Serial.println(“”) y un delay de 3 segundos una vez enviados los 7 mensajes.
+<img width="380" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/e1d79308-1b5f-4bc3-9e28-d02265e57688">
+
+Después de verificar que haya sido detectado el dispositivo, se debe obtener la direccion generada por la conexión para ponerla en el codigo y que pueda correr, esta linea se cambia donde se define el serial y su velocidad, esta es la linea de codigo que se debe correr en terminal 
+
+<img width="411" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/884f71cb-03ee-4b37-9ae9-2fed6e68c15b">
+
+Luego de obtener los datos necesarios para dibujar en la pantalla oled. El código de python se utiliza para establecer la comunicación serial entre el Arduino y la RaspBerry Pi, primero establece la velocidad de transmisión de datos o baudios a los cuales se comunican ambos dispositivos en la función setup() como se requiere en el protocolo UART para finalmente mandar los 7 mensajes arbitrarios en la función loop utilizando Serial.println(“”) y un delay de 3 segundos una vez enviados los 7 mensajes.
 
 Código Python:
 
