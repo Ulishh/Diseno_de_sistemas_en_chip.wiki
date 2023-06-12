@@ -56,7 +56,8 @@ void usart_init(void){
 
 Código Main, recibe la instrucción de movimiento a través del puerto Serial:
 
-unsigned char ch;
+int main(void){
+        unsigned char ch;
 	usart_init();
 	
 	//Definiciones robot
