@@ -12,52 +12,49 @@ Dentro de la misma interfaz gráfica se realiaz toda la lógica requerida para l
 Para el control del robot se trabajó directamente con los registros correspondientes para el control de cada uno de los motores y su movimiento deseado, así como la configuración UART y PWM.
 ### Código
 
-#define F_CPU 16000000UL
-#include <avr/io.h>
-#include <util/delay.h>
-
-Código de movimiento de motores:
-Se declaran como salida los puertos G y B correspondientes a cada movimiento.
-void forward(){
+        #define F_CPU 16000000UL
+        #include <avr/io.h>
+        #include <util/delay.h>
+ 
+        //Código de movimiento de motores
+        //Se declaran como salida los puertos G y B correspondientes a cada movimiento.
+        void forward(){
 	PORTC  =  0b00010101; // Input1 e Input2 de M1, M2 y M4
 	PORTG  =  0b00000001; // Input1 e Input2 de M3
-}
+        }
 
-void backward(){
+        void backward(){
 	PORTC  =  0b00101010; // Input1 e Input2 de M1, M2 y M4
 	PORTG  =  0b00000010; // Input1 e Input2 de M3
-}
+        }
 
-void right(){
+        void right(){
 	PORTC  =  0b00101001; // Input1 e Input2 de M1, M2 y M4
 	PORTG  =  0b00000001; // Input1 e Input2 de M3
-}
+        }
 
-void left(){
+        void left(){
 	PORTC  =  0b00010110; // Input1 e Input2 de M1, M2 y M4
 	PORTG  =  0b00000010; // Input1 e Input2 de M3
-}
+        }
 
-void stop(){
+        void stop(){
 	PORTC  =  0b00000000; // Input1 e Input2 de M1, M2 y M4
 	PORTG  =  0b00000000; // Input1 e Input2 de M3
-}
+        }
 
-Se inicializa el UART con una configuración de 9600 bps:
-
-void usart_init(void){
+        //Se inicializa el UART con una configuración de 9600 bps
+        void usart_init(void){
 	UCSR2B =(1<<RXEN2)|(1<<TXEN2);   	//Enable receiver
 	//UCSR2B =;                             //Enable transmitter
 	UCSR2C =(1<<UCSZ21)|(1<<UCSZ20);	//8 bits
 	
 	//Desire bps = (clk/16(X+1))
 	UBRR2L =103; //Valor de X para 9600 bps
-}
+        }
 
-Código Main, recibe la instrucción de movimiento a través del puerto Serial:
-`
-//Inicio del código
-int main(void){
+        //Código Main, recibe la instrucción de movimiento a través del puerto Serial
+        int main(void){
         unsigned char ch;
 	usart_init();
 	
