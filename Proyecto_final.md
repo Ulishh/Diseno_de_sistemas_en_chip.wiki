@@ -109,4 +109,6 @@ Para el control del robot se trabajó directamente con los registros correspondi
 	return 0;
 }
 `
+## Adaptacion a FreeRTOS
+
 ## ESP 32
