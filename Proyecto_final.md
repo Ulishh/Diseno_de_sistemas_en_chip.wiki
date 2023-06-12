@@ -56,6 +56,7 @@ void usart_init(void){
 
 Código Main, recibe la instrucción de movimiento a través del puerto Serial:
 `
+//Inicio del código
 int main(void){
         unsigned char ch;
 	usart_init();
