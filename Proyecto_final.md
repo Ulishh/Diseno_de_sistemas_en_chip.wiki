@@ -55,7 +55,7 @@ void usart_init(void){
 }
 
 Código Main, recibe la instrucción de movimiento a través del puerto Serial:
-
+`
 int main(void){
         unsigned char ch;
 	usart_init();
@@ -110,4 +110,5 @@ int main(void){
 	}
 	return 0;
 }
+`
 ## ESP 32
