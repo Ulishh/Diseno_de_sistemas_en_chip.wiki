@@ -309,20 +309,20 @@ Para el control del robot se trabajó directamente con los registros correspondi
       USART_send((unsigned char *)valueReceived); //Envia a través del UART
     }
     vTaskDelay(pdMS_TO_TICKS(100));
-  }
-}
-//Funcion que envia datos por el UART
-void USART_send (unsigned char ch){
-  while (!(UCSR2A &(1<< UDRE2))); //WAIT UNTIL UDR2 IS EMPTY
-  UDR2 = ch;            //TRANSMIT CH
-}
+    }
+    }
+    //Funcion que envia datos por el UART
+    void USART_send (unsigned char ch){
+    while (!(UCSR2A &(1<< UDRE2))); //WAIT UNTIL UDR2 IS EMPTY
+    UDR2 = ch;            //TRANSMIT CH
+    }
 
-void loop(){
-  rgbled_68.setColor(0, 0, 100);
-  rgbled_68.show();
-  rgbled_67.setColor(0, 0, 100);
-  rgbled_67.show();
-  _delay_ms(200);
-}
+    void loop(){
+    rgbled_68.setColor(0, 0, 100);
+    rgbled_68.show();
+    rgbled_67.setColor(0, 0, 100);
+    rgbled_67.show();
+    _delay_ms(200);
+    }
 
 ## ESP 32
