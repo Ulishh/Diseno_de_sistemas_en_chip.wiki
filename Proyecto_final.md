@@ -4,7 +4,7 @@ Material: RaspBerry Pi 4, MBot(Arduino 2560), ESP 32, teclado matricial y pantal
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/0d2cf240-d941-480e-b8df-e682488a2aa4)
 
 ## Detalles de la conexión
-![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/7c84b563-4b3d-40c4-8d28-db6aee74599c)
+![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/2c71b4dc-0a94-4a39-b285-71d3eebb1460)
 
 ## Interfaz Gráfica
 La interfaz gráfica se desarrollo con ayuda de Qt Designer, una herramienta para lenguaje python que facilita el desarrollo de interfaces gráficas, en esta se configuró la lista de canciones a desplegar, así como botones de "Play", "Pause", "Unpause" y "Stop", además de los botones requeridos para el control de Robot, ya sea instrucciones de adelante, atrás, izquierda y derecha.
