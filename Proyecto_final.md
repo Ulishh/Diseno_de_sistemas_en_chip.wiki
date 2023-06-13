@@ -213,11 +213,11 @@ Para el control del robot se trabajó directamente con los registros correspondi
     sei();
     }
 
-void vMotores(void * pvParameters){
-  //Recibe datos por el UART para movimiento
-  while(1){
-     while(!(UCSR2A&(1<<RXC2))); //Wait until new data
-      ch = UDR2;
+    void vMotores(void * pvParameters){
+    //Recibe datos por el UART para movimiento
+    while(1){
+    while(!(UCSR2A&(1<<RXC2))); //Wait until new data
+    ch = UDR2;
       
     if(ch == 'f'){
       forward();
@@ -235,18 +235,18 @@ void vMotores(void * pvParameters){
       stop_motor();
     } 
     vTaskDelay(pdMS_TO_TICKS(100));
-  }
-}
+    }
+    }
 
-//Funcion de sensores de colisión y envía datos a la queue
-void vSenderTask(void * pvParameters)
-{
-  unsigned char valueToSend;
-  BaseType_t qStatus; //Tipo de dato que se ajusta a la arquitectura del equipo
-  const TickType_t xTicksToWait = pdMS_TO_TICKS(100);
+    //Funcion de sensores de colisión y envía datos a la queue
+    void vSenderTask(void * pvParameters)
+    {
+    unsigned char valueToSend;
+    BaseType_t qStatus; //Tipo de dato que se ajusta a la arquitectura del equipo
+    const TickType_t xTicksToWait = pdMS_TO_TICKS(100);
 
-  while(1)
-  {
+    while(1)
+    {
     //Sensores de colisión
     if((collision_65.isCollision())  ||  (collision_66.isCollision())){
     valueToSend = 'R'; //Retrocede 1 cancion
@@ -290,14 +290,14 @@ void vSenderTask(void * pvParameters)
     }
     //necessary for the operation of the serial monitor
     vTaskDelay(pdMS_TO_TICKS(100));
-  }
-}
-//Funcion que recibe datos de la queue
-void vReceiverTask(void * pvParameters)
-{
-  unsigned char valueReceived;
-  BaseType_t qStatus;
-  const TickType_t xTicksToWait = pdMS_TO_TICKS(100);
+    }
+   }
+   //Funcion que recibe datos de la queue
+   void vReceiverTask(void * pvParameters)
+   {
+   unsigned char valueReceived;
+   BaseType_t qStatus;
+   const TickType_t xTicksToWait = pdMS_TO_TICKS(100);
 
   while(1)
   {
