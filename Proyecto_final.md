@@ -3,6 +3,9 @@ Este proyecto tuvo como objetivo desarrollar una implementación de un sistema c
 Material: RaspBerry Pi 4, MBot(Arduino 2560), ESP 32, teclado matricial y pantalla OLED.
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/0d2cf240-d941-480e-b8df-e682488a2aa4)
 
+## Detalles de la conexión
+![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/7c84b563-4b3d-40c4-8d28-db6aee74599c)
+
 ## Interfaz Gráfica
 La interfaz gráfica se desarrollo con ayuda de Qt Designer, una herramienta para lenguaje python que facilita el desarrollo de interfaces gráficas, en esta se configuró la lista de canciones a desplegar, así como botones de "Play", "Pause", "Unpause" y "Stop", además de los botones requeridos para el control de Robot, ya sea instrucciones de adelante, atrás, izquierda y derecha.
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/02c93d28-f067-4a00-97a6-7c97508c587a)
@@ -100,7 +103,7 @@ Para el control del robot se trabajó directamente con los registros correspondi
         }
 
 ## Adaptacion a FreeRTOS
-El mismo código realizado en MiroChip se pasó a FreeRTOS, el cual es un sistema operativo de tiempo real para dispositivos embebidos, este sistema operativo fue utilizado para la implementación de las tareas de los sensores de colisión, estos datos son enviados y recibidos a través de una Queue, este dato es recibido posteriormente por el ESP-32 para ser subido a la base de datos.
+El mismo código realizado en MiroChip se pasó a FreeRTOS, el cual es un sistema operativo de tiempo real para dispositivos embebidos, este sistema operativo fue utilizado para la implementación de las tareas de los sensores de colisión, estos datos son enviados y recibidos a través de una Queue, este dato es recibido posteriormente por el ESP-32 para ser subido a la base de datos y luego ser analizado por el reproductor MP3.
 ### Código
 
     #include <Arduino.h>
@@ -328,4 +331,5 @@ El mismo código realizado en MiroChip se pasó a FreeRTOS, el cual es un sistem
       _delay_ms(200);
     }
 
-## ESP 32
+## ESP32
+El ESP32 fue utilizado  como un intermediario entre el robot MBot Mega y la RaspBerry Pi 4 para hacer la conexión entre ambos microcontroladores a través de la base de datos Firebase (referir a la primera imagen para más detalles de la conexión).
