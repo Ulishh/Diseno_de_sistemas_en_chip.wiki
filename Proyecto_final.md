@@ -304,11 +304,10 @@ Para el control del robot se trabajó directamente con los registros correspondi
     //Recibe valueReceived de la Queue
     qStatus = xQueueReceive(myQueue, &valueReceived, portMAX_DELAY);
 
-      if(qStatus == pdPASS)
-      {
-        USART_send((unsigned char *)valueReceived); //Envia a través del UART
-      }
-     vTaskDelay(pdMS_TO_TICKS(100));
+    if(qStatus == pdPASS){
+    USART_send((unsigned char *)valueReceived); //Envia a través del UART
+    }
+    vTaskDelay(pdMS_TO_TICKS(100));
     }
     }
 
