@@ -310,7 +310,7 @@ Para el control del robot se trabajó directamente con los registros correspondi
       }
      vTaskDelay(pdMS_TO_TICKS(100));
     }
-   }
+    }
 
     //Funcion que envia datos por el UART
     void USART_send (unsigned char ch){
