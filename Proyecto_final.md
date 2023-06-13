@@ -100,6 +100,9 @@ Para el control del robot se trabajó directamente con los registros correspondi
         }
 
 ## Adaptacion a FreeRTOS
+El mismo código realizado en MiroChip se pasó a FreeRTOS, el cual es un sistema operativo de tiempo real para dispositivos embebidos, este sistema operativo fue utilizado para la implementación de las tareas de los sensores de colisión, estos datos son enviados y recibidos a través de una Queue, este dato es recibido posteriormente por el ESP-32 para ser subido a la base de datos.
+### Código
+
     #include <Arduino.h>
     #include <Wire.h>
     #include <SoftwareSerial.h>
