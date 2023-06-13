@@ -262,12 +262,12 @@ Para el control del robot se trabajó directamente con los registros correspondi
         rgbled_67.show();
         rgbled_68.setColor(100, 0, 0);
         rgbled_68.show();
-      }
-     //Sensores de barrera
+        }
+    //Sensores de barrera
     }else if(barrier_60.isBarried()|| barrier_61.isBarried()|| barrier_62.isBarried()){
-      valueToSend = 'A'; //Avanza una cancion
-      //Envia valueToSend a la Queue
-      qStatus = xQueueSend(myQueue, &valueToSend, portMAX_DELAY);
+    valueToSend = 'A'; //Avanza una cancion
+    //Envia valueToSend a la Queue
+    qStatus = xQueueSend(myQueue, &valueToSend, portMAX_DELAY);
     
       if(qStatus == pdPASS)
       {
@@ -291,7 +291,7 @@ Para el control del robot se trabajó directamente con los registros correspondi
     //necessary for the operation of the serial monitor
     vTaskDelay(pdMS_TO_TICKS(100));
     }
-   }
+    }
      //Funcion que recibe datos de la queue
      void vReceiverTask(void * pvParameters)
      {
