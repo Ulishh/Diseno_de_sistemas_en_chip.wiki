@@ -12,7 +12,9 @@ La interfaz gráfica se desarrollo con ayuda de Qt Designer, una herramienta que
 
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/02c93d28-f067-4a00-97a6-7c97508c587a)
 
-Dentro de la misma interfaz gráfica se realiza toda la lógica requerida para la comunicación con la base de datos Firebase, utilizada para actualizar la posición del robot así como para obtener la canción a reproducir, la comunicación con el Display OLED I2C, utilizado para desplegar la información de la canción a reproducir (nombre de la canción, nombre del artista y nombre del álbum). Todo diseñado para correr en una RaspBerry 4 con sistema operativo Raspbian.
+Dentro de la misma interfaz gráfica se realiza toda la lógica requerida para la comunicación con la base de datos Firebase, utilizada para actualizar la posición del robot así como para obtener la canción a reproducir automaticamente cuando el dato en la Firebase cambie, además la comunicación con el Display OLED por medio del protocolo de comunicación I2C, fue utilizado para desplegar la información de la canción a reproducir (nombre de la canción, nombre del artista y nombre del álbum). Todo diseñado para correr en una RaspBerry 4 con sistema operativo Raspbian.
+###Codigo
+
 
 ## Control Robot
 Para el control del robot se trabajó directamente con los registros correspondientes para el control de cada uno de los motores y su movimiento deseado, así como la configuración UART y PWM.
