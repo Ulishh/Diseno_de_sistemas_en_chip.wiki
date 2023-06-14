@@ -8,7 +8,8 @@ Material: RaspBerry Pi 4, MBot(Arduino 2560), ESP 32, teclado matricial y pantal
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/2c71b4dc-0a94-4a39-b285-71d3eebb1460)
 
 ## Interfaz Gráfica
-La interfaz gráfica se desarrollo con ayuda de Qt Designer, una herramienta para lenguaje python que facilita el desarrollo de interfaces gráficas, en esta se configuró la lista de canciones a desplegar, así como botones de "Play", "Pause", "Unpause" y "Stop", además de los botones requeridos para el control de Robot, ya sea instrucciones de adelante, atrás, izquierda y derecha.
+La interfaz gráfica se desarrollo con ayuda de Qt Designer, una herramienta que almacena la interfaz como un archivo ".ui" y que es posible convertir ese archivo a lenguaje python para facilitar el desarrollo de interfaces gráficas, en esta se configuró la lista de canciones a desplegar, así como botones de "Play", "Pause", "Unpause" y "Stop", además de los botones requeridos para el control de Robot, ya sea instrucciones de adelante, atrás, izquierda y derecha.
+
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/02c93d28-f067-4a00-97a6-7c97508c587a)
 
 Dentro de la misma interfaz gráfica se realiza toda la lógica requerida para la comunicación con la base de datos Firebase, utilizada para actualizar la posición del robot así como para obtener la canción a reproducir, la comunicación con el Display OLED I2C, utilizado para desplegar la información de la canción a reproducir (nombre de la canción, nombre del artista y nombre del álbum). Todo diseñado para correr en una RaspBerry 4 con sistema operativo Raspbian.
