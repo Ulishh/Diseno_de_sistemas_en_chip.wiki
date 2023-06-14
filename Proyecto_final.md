@@ -14,7 +14,7 @@ La interfaz gráfica se desarrollo con ayuda de Qt Designer, una herramienta que
 
 Dentro de la misma interfaz gráfica se realiza toda la lógica requerida para la comunicación con la base de datos Firebase, utilizada para actualizar la posición del robot así como para obtener la canción a reproducir automaticamente cuando el dato en la Firebase cambie, además la comunicación con el Display OLED por medio del protocolo de comunicación I2C, fue utilizado para desplegar la información de la canción a reproducir (nombre de la canción, nombre del artista y nombre del álbum). Todo diseñado para correr en una RaspBerry 4 con sistema operativo Raspbian.
 ###Codigo
-
+Insertar codigo
 
 ## Base de datos (firebase)
 Para la base de datos creamos una sección/nodo llamado "mbot" dentro de la cual hay otros 3 nodos, uno esta destinado para el número de la canción a reproducir, otro para la dirección del mbot y el último para los sensores del mbot, saber cual esta siendo detectado, el de colisión o el de proximidad. Por medio de la base de datos comunicamos los microcontroladores para que lean los valores de los nodos y para que actualicen los valores de acuerdo a la programación
