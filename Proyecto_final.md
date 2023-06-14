@@ -16,6 +16,11 @@ Dentro de la misma interfaz gráfica se realiza toda la lógica requerida para l
 ###Codigo
 
 
+## Base de datos (firebase)
+Para la base de datos creamos una sección/nodo llamado "mbot" dentro de la cual hay otros 3 nodos, uno esta destinado para el número de la canción a reproducir, otro para la dirección del mbot y el último para los sensores del mbot, saber cual esta siendo detectado, el de colisión o el de proximidad. Por medio de la base de datos comunicamos los microcontroladores para que lean los valores de los nodos y para que actualicen los valores de acuerdo a la programación
+
+<img width="680" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/6f7acc23-d429-4e05-85a5-a3a527b0489e">
+
 ## Control Robot
 Para el control del robot se trabajó directamente con los registros correspondientes para el control de cada uno de los motores y su movimiento deseado, así como la configuración UART y PWM.
 ### Código
