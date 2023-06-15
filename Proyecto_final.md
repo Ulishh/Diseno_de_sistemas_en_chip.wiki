@@ -783,4 +783,4 @@ y para correr el script se escribe este comando:
 <img width="275" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/88a0120b-ad14-40a2-b4ff-287bd0ea7165">
 
 ### Video
-(https://github.com/Ulishh/Diseno_de_sistemas_en_chip/wiki/Proyecto_final)](https://youtu.be/7QQP3g7kWLo)
+https://youtu.be/7QQP3g7kWLo
