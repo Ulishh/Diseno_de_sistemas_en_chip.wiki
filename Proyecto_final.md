@@ -367,8 +367,11 @@ El segundo archivo tiene la extensión ".sh", en este archivo el cual se ejecuta
     python3 p4.py `
 
 Los dos documentos que creamos contienen funciones propias de linux, por lo que se requiere darle los permisos necesarios a los archivos con el siguiente comando: 
+
     chmod 777 [nombre_archivo]
+
 y para correr el script se escribe este comando:
+
     ./[nombre_archivo]
 
 <img width="307" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/537351f0-626f-486c-81d8-824501bc434f">
