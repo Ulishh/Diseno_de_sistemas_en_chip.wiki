@@ -78,8 +78,7 @@ Dentro de la misma interfaz gráfica se realiza toda la lógica requerida para l
         def setupUi(self, MainWindow):
             MainWindow.setObjectName("MainWindow")
             MainWindow.resize(800, 600)
-            MainWindow.setStyleSheet("border-color: rgb(0, 0, 0);\n"
-"background-color: rgb(167, 167, 167);")
+            MainWindow.setStyleSheet("border-color: rgb(0, 0, 0);background-color: rgb(167, 167, 167);")
             self.centralwidget = QtWidgets.QWidget(MainWindow)
             self.centralwidget.setObjectName("centralwidget")
             self.textBrowser = QtWidgets.QTextBrowser(self.centralwidget)
@@ -120,13 +119,11 @@ Dentro de la misma interfaz gráfica se realiza toda la lógica requerida para l
             self.Stop_robot.setObjectName("Stop_robot")
             self.unpauseButton = QtWidgets.QPushButton(self.centralwidget)
             self.unpauseButton.setGeometry(QtCore.QRect(400, 290, 71, 31))
-            self.unpauseButton.setStyleSheet("background-color: rgb(255, 255, 255);\n"
-"border-color: rgb(0, 0, 0);")
+            self.unpauseButton.setStyleSheet("background-color: rgb(255, 255, 255);border-color: rgb(0, 0, 0);")
             self.unpauseButton.setObjectName("unpauseButton")
             self.label = QtWidgets.QLabel(self.centralwidget)
             self.label.setGeometry(QtCore.QRect(350, 0, 91, 21))
-            self.label.setStyleSheet("background-color: rgb(255, 255, 255);\n"
-"")
+            self.label.setStyleSheet("background-color: rgb(255, 255, 255);"")
             self.label.setLineWidth(1)
             self.label.setTextFormat(QtCore.Qt.RichText)
             self.label.setAlignment(QtCore.Qt.AlignCenter)
