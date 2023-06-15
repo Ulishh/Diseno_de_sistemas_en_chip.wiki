@@ -374,7 +374,7 @@ y para correr el script se escribe este comando:
 
     ./[nombre_archivo]
 
-<img width="279" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/f4ef9a23-0c61-4601-9efe-49f7de8ba529">
+<img width="64" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/3332c422-c3e1-445c-9366-3864cd77f571">
 
 ## Resultados
 
