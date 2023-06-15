@@ -1,6 +1,6 @@
 Objetivo del proyecto
 
-Este proyecto tuvo como objetivo desarrollar una implementación de un sistema computacional, basado en microcontroladores, para diseñar e implementar un reproductor de música con integración con un MBot, con el obejtivo de poder controlar los movimientos del mismo desde la misma interfaz del reproductor de música y que a su vez, sea posible cambiar la canción a reproducir a través de un teclado matricial. Estos sistemas son capaces de comunicarse de manera inalámbrica utilizando una base de datos (Firebase) a la cual se envian y reciben los datos correspondientes para la operación de ambos componenetes.
+[Este proyecto](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/blob/main/MBot.zip) tuvo como objetivo desarrollar una implementación de un sistema computacional, basado en microcontroladores, para diseñar e implementar un reproductor de música con integración con un MBot, con el obejtivo de poder controlar los movimientos del mismo desde la misma interfaz del reproductor de música y que a su vez, sea posible cambiar la canción a reproducir a través de un teclado matricial. Estos sistemas son capaces de comunicarse de manera inalámbrica utilizando una base de datos (Firebase) a la cual se envian y reciben los datos correspondientes para la operación de ambos componenetes.
 Material: RaspBerry Pi 4, MBot(Arduino 2560), ESP 32, teclado matricial y pantalla OLED.
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/0d2cf240-d941-480e-b8df-e682488a2aa4)
 
