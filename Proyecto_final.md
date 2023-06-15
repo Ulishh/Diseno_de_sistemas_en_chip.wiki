@@ -5,6 +5,7 @@ Material: RaspBerry Pi 4, MBot(Arduino 2560), ESP 32, teclado matricial y pantal
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/0d2cf240-d941-480e-b8df-e682488a2aa4)
 
 ## Detalles de la conexión
+
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/2c71b4dc-0a94-4a39-b285-71d3eebb1460)
 
 ## Interfaz Gráfica
@@ -13,8 +14,9 @@ La interfaz gráfica se desarrollo con ayuda de Qt Designer, una herramienta que
 ![image](https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/127231224/02c93d28-f067-4a00-97a6-7c97508c587a)
 
 Dentro de la misma interfaz gráfica se realiza toda la lógica requerida para la comunicación con la base de datos Firebase, utilizada para actualizar la posición del robot así como para obtener la canción a reproducir automaticamente cuando el dato en la Firebase cambie, además la comunicación con el Display OLED por medio del protocolo de comunicación I2C, fue utilizado para desplegar la información de la canción a reproducir (nombre de la canción, nombre del artista y nombre del álbum). Todo diseñado para correr en una RaspBerry 4 con sistema operativo Raspbian.
-###Codigo
-Insertar codigo
+
+### Código
+> Insertar codigo
 
 ## Base de datos (firebase)
 Para la base de datos creamos una sección/nodo llamado "mbot" dentro de la cual hay otros 3 nodos, uno esta destinado para el número de la canción a reproducir, otro para la dirección del mbot y el último para los sensores del mbot, saber cual esta siendo detectado, el de colisión o el de proximidad. Por medio de la base de datos comunicamos los microcontroladores para que lean los valores de los nodos y para que actualicen los valores de acuerdo a la programación
@@ -342,3 +344,28 @@ El mismo código realizado en MiroChip se pasó a FreeRTOS, el cual es un sistem
 
 ## ESP32
 El ESP32 fue utilizado  como un intermediario entre el robot MBot Mega y la RaspBerry Pi 4 para hacer la conexión entre ambos microcontroladores a través de la base de datos Firebase (referir a la primera imagen para más detalles de la conexión).
+### Código
+
+
+## Acceso directo
+Dentro del mismo proyecto creamos un acceso directo en el escritorio, simulando el uso de una aplicación en la cual se abre solo dando clic en el acceso directo y no escribiendo código en la terminal. El primer archivo tiene la extensión ".desktop", en este definimos el nombre del acceso directo, comentarios, la imagen y el archivo a ejecutar.
+`#!/bin/bash
+[Desktop Entry]
+Name = Interfaz Mbot
+Comment = My application of Diseno en chip
+Icon = /home/roboinges/Downloads/coche.png
+Exec = /home/roboinges/Documents/Diseno_en_chip/com
+Type = Application
+Encoding = UTF-8
+Terminal = False`
+El segundo archivo tiene la extensión ".sh", en este archivo el cual se ejecutara con el anterior, tiene solo 2 lineas de código en las cuales en una cambia la dirección a la ruta donde se encuentra la interfaz y en la otro ejecuta el código.
+`#!/bin/bash
+cd "/home/roboinges/Documents/Diseno_en_chip/mp3_player"
+python3 p4.py `
+
+Los dos documentos que creamos contienen funciones propias de linux, por lo que se requiere darle los permisos necesarios a los archivos con el siguiente comando: 
+`chmod 777 [nombre_archivo]`
+y para correr el script se escribe este comando:
+`./[nombre_archivo]`
+
+<img width="307" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/537351f0-626f-486c-81d8-824501bc434f">
