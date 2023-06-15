@@ -359,24 +359,16 @@ Dentro del mismo proyecto creamos un acceso directo en el escritorio, simulando 
     Type = Application
     Encoding = UTF-8
     Terminal = False
-`
-#!/bin/bash
-[Desktop Entry]
-Name = Interfaz Mbot
-Comment = My application of Diseno en chip
-Icon = /home/roboinges/Downloads/coche.png
-Exec = /home/roboinges/Documents/Diseno_en_chip/com
-Type = Application
-Encoding = UTF-8
-Terminal = False`
+
 El segundo archivo tiene la extensión ".sh", en este archivo el cual se ejecutara con el anterior, tiene solo 2 lineas de código en las cuales en una cambia la dirección a la ruta donde se encuentra la interfaz y en la otro ejecuta el código.
-`#!/bin/bash
-cd "/home/roboinges/Documents/Diseno_en_chip/mp3_player"
-python3 p4.py `
+
+    #!/bin/bash
+    cd "/home/roboinges/Documents/Diseno_en_chip/mp3_player"
+    python3 p4.py `
 
 Los dos documentos que creamos contienen funciones propias de linux, por lo que se requiere darle los permisos necesarios a los archivos con el siguiente comando: 
-`chmod 777 [nombre_archivo]`
+    chmod 777 [nombre_archivo]`
 y para correr el script se escribe este comando:
-`./[nombre_archivo]`
+    ./[nombre_archivo]`
 
 <img width="307" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/537351f0-626f-486c-81d8-824501bc434f">
