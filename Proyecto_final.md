@@ -603,6 +603,147 @@ El mismo código realizado en MiroChip se pasó a FreeRTOS, el cual es un sistem
 ## ESP32
 El ESP32 fue utilizado  como un intermediario entre el robot MBot Mega y la RaspBerry Pi 4 para hacer la conexión entre ambos microcontroladores a través de la base de datos Firebase (referir a la primera imagen para más detalles de la conexión).
 ### Código
+    #include <Arduino.h>
+    #include <ctype.h>
+    #if defined(ESP32)
+      #include <WiFi.h>
+      #include <SD.h>
+    #elif defined(ESP8266)
+    #endif
+    #include <Firebase_ESP_Client.h>
+    
+    //Provide the token generation process info.
+    #include "addons/TokenHelper.h"
+    //Provide the RTDB payload printing info and other helper functions.
+    #include "addons/RTDBHelper.h"
+
+    // Insert your network credentials
+    #define WIFI_SSID "Mi 9T Pro"
+    #define WIFI_PASSWORD "Aviones31"
+    
+    //Firebase API Key
+    #define API_KEY "AIzaSyApifcKhHGhFe0OmXXGjSodkXAlbshsR60"
+    #define DATABASE_URL "https://esp-mbot-default-rtdb.firebaseio.com"
+    // importa libreria Keypad
+    #include <Keypad.h>
+
+    //Define Firebase Data object
+    FirebaseData fbdo;
+
+    FirebaseAuth auth;
+    FirebaseConfig config;
+    //Variables para Firebase
+    unsigned long sendDataPrevMillis = 0;
+    String movement;
+    String movement_tmp;
+    float floatValue;
+    bool signupOK = false;
+    char key_char;
+    String sensor_read;
+    String sensor_read_tmp;
+    int key_int = 0;
+    
+    // define numero de filas
+    const uint8_t ROWS = 4;
+    // define numero de columnas
+    const uint8_t COLS = 4;
+    // define la distribucion de teclas
+    char keys[ROWS][COLS] = {
+      { '1', '2', '3', 'A' },
+      { '4', '5', '6', '0' },
+      { '7', '8', '9', '0' },
+      { '*', '0', '#', '0' }
+    };
+    // pines correspondientes a las columnas
+    uint8_t rowPins[ROWS] = { 13, 12, 14, 27 };
+    // pines correspondientes a las filas
+    uint8_t colPins[COLS] = { 26, 25, 33, 32 };
+    // crea objeto con los prametros creados previamente
+    Keypad keypad = Keypad(makeKeymap(keys), rowPins, colPins, ROWS, COLS);
+    //Matrix
+    int cancion[2];
+    //Contador digitos
+    int contador = 0;
+    //Int cancion
+    int int_cancion = 0;
+    int int_cancion_tmp=0;
+    //Funcion que envia cancion
+    void sendSONG(int count){
+      Firebase.RTDB.setInt(&fbdo, "mbot/cancion", count);
+    }
+    //Funcion que envia estatus sensor
+    void sendSENSOR(String count){
+      Firebase.RTDB.setString(&fbdo, "mbot/sensor", count);
+    }
+    
+    String getMOVEMENT(){
+      String stringValue;
+      //Recibe string (movimiento MBot)
+      if (Firebase.RTDB.getString(&fbdo, "/mbot/direc")) {
+         if (fbdo.dataType() == "string") {
+           stringValue = fbdo.stringData();
+           return stringValue;
+         }
+      }
+    }
+
+    void setup(){
+      Serial.begin(9600);
+      WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
+      while (WiFi.status() != WL_CONNECTED){
+        delay(100);
+      }
+      config.api_key = API_KEY;
+      config.database_url = DATABASE_URL;
+      if (Firebase.signUp(&config, &auth, "", "")){
+        signupOK = true;
+      }
+      config.token_status_callback = tokenStatusCallback; //see addons/TokenHelper.h
+      Firebase.begin(&config, &auth);
+      Firebase.reconnectWiFi(true);
+    }
+    
+    void loop(){
+      //Envia número cancion a 3 digitos
+      key_char = keypad.getKey();
+      key_int = key_char - '0';
+      if (key_char) {
+        cancion[contador] = key_int;
+        contador++;
+    
+        //Concatenacion ints
+        if(contador == 2 && key_char !='A'){
+          int_cancion = cancion[0]*10 + cancion[1];
+          //Enviar informacion de la cancion
+          if (Firebase.ready() && signupOK){
+            sendSONG(int_cancion);
+          }
+          contador = 0;
+        }else if(key_char=='A'){
+          sendSONG(100);
+          contador=0;
+        }
+      }
+      //Recibe datos de movimiento
+      if (Firebase.ready() && signupOK && (millis() - sendDataPrevMillis > 400 || sendDataPrevMillis == 0)){
+        sendDataPrevMillis = millis();
+        //Funcion que recibe movimiento
+        movement = getMOVEMENT();
+        //if(movement != movement_tmp){
+          //movement_tmp = movement;
+          //Serial.println(movement_tmp);
+        //}
+        Serial.println(movement);
+      }
+      if(Serial.available()>0 && Firebase.ready() && signupOK){
+        sensor_read= Serial.read();
+        if(sensor_read != sensor_read_tmp){
+          sensor_read_tmp = sensor_read;
+          sendSENSOR(sensor_read_tmp);
+        }
+      }
+    }
+
 
 
 ## Acceso directo
