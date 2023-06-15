@@ -349,7 +349,18 @@ El ESP32 fue utilizado  como un intermediario entre el robot MBot Mega y la Rasp
 
 ## Acceso directo
 Dentro del mismo proyecto creamos un acceso directo en el escritorio, simulando el uso de una aplicación en la cual se abre solo dando clic en el acceso directo y no escribiendo código en la terminal. El primer archivo tiene la extensión ".desktop", en este definimos el nombre del acceso directo, comentarios, la imagen y el archivo a ejecutar.
-`#!/bin/bash
+
+    #!/bin/bash
+    [Desktop Entry]
+    Name = Interfaz Mbot
+    Comment = My application of Diseno en chip
+    Icon = /home/roboinges/Downloads/coche.png
+    Exec = /home/roboinges/Documents/Diseno_en_chip/com
+    Type = Application
+    Encoding = UTF-8
+    Terminal = False
+`
+#!/bin/bash
 [Desktop Entry]
 Name = Interfaz Mbot
 Comment = My application of Diseno en chip
