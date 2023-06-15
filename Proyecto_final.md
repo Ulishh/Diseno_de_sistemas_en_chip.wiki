@@ -601,7 +601,7 @@ El mismo código realizado en MiroChip se pasó a FreeRTOS, el cual es un sistem
     }
 
 ## ESP32
-El ESP32 fue utilizado  como un intermediario entre el robot MBot Mega y la RaspBerry Pi 4 para hacer la conexión entre ambos microcontroladores a través de la base de datos Firebase (referir a la primera imagen para más detalles de la conexión).
+El ESP32 fue utilizado  como un intermediario entre el robot MBot Mega y la RaspBerry Pi 4 para hacer la conexión entre ambos microcontroladores a través de la base de datos Firebase (referir a la primera imagen para más detalles de la conexión). Este recibia valores en ASCII de ser activados los sensores, para posteriormente ser enviados a la base de datos, así como se encargara de enviar los datos de la base de datos para ser enviados por el serial al MBot. De la misma manera se encarga de leer los datos del teclado matricial (cancion a enviar) para ser enviados a la base de datos y posteriormente ser interpretados por la Interfaz MP3.
 ### Código
     #include <Arduino.h>
     #include <ctype.h>
