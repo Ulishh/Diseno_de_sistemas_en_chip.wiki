@@ -575,9 +575,9 @@ El mismo código realizado en MiroChip se pasó a FreeRTOS, el cual es un sistem
      const TickType_t xTicksToWait = pdMS_TO_TICKS(100);
 
    while(1)
-   {
-    //Recibe valueReceived de la Queue
-    qStatus = xQueueReceive(myQueue, &valueReceived, portMAX_DELAY);
+    {
+      //Recibe valueReceived de la Queue
+      qStatus = xQueueReceive(myQueue, &valueReceived, portMAX_DELAY);
 
     if(qStatus == pdPASS){
     USART_send((unsigned char *)valueReceived); //Envia a través del UART
