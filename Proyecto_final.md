@@ -574,8 +574,8 @@ El mismo código realizado en MiroChip se pasó a FreeRTOS, el cual es un sistem
      BaseType_t qStatus;
      const TickType_t xTicksToWait = pdMS_TO_TICKS(100);
 
-   while(1)
-    {
+     while(1)
+     {
       //Recibe valueReceived de la Queue
       qStatus = xQueueReceive(myQueue, &valueReceived, portMAX_DELAY);
 
