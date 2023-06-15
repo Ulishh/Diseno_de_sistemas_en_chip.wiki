@@ -47,14 +47,14 @@ Dentro de la misma interfaz gráfica se realiza toda la lógica requerida para l
 
     #Configuracion de la base de datos sobre la que trabajamos
     config = {
-      "apiKey": "AIzaSyApifcKhHGhFe0OmXXGjSodkXAlbshsR60",
+      "apiKey": "AIzaSyApifcKhHGhFe0OmXXGjSodkXAlbshs---",
       "authDomain": "esp-mbot.firebaseapp.com",
       "databaseURL": "https://esp-mbot-default-rtdb.firebaseio.com",
       "projectId": "esp-mbot",
       "storageBucket": "esp-mbot.appspot.com",
       "messagingSenderId": "578463665827",
       "appId": "1:578463665827:web:19d235d336522b480a3916",
-      "measurementId": "G-H3BDYQS5BQ"
+      "measurementId": "G-H3BDYQS5--"
     }
     #Inicializacion de firebase
     firebase = pyrebase.initialize_app(config)
@@ -619,10 +619,10 @@ El ESP32 fue utilizado  como un intermediario entre el robot MBot Mega y la Rasp
 
     // Insert your network credentials
     #define WIFI_SSID "Mi 9T Pro"
-    #define WIFI_PASSWORD "Aviones31"
+    #define WIFI_PASSWORD "-------"
     
     //Firebase API Key
-    #define API_KEY "AIzaSyApifcKhHGhFe0OmXXGjSodkXAlbshsR60"
+    #define API_KEY "AIzaSyApifcKhHGhFe0OmXXGjSodkXAlbshs---"
     #define DATABASE_URL "https://esp-mbot-default-rtdb.firebaseio.com"
     // importa libreria Keypad
     #include <Keypad.h>
