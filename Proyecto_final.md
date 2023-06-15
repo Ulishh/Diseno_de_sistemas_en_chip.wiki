@@ -375,3 +375,13 @@ y para correr el script se escribe este comando:
     ./[nombre_archivo]
 
 <img width="307" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/537351f0-626f-486c-81d8-824501bc434f">
+
+## Resultados
+
+<img width="319" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/87d7d6f6-d7e4-42ec-bd72-9db12604e5df">
+<img width="294" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/ef8d6544-4662-4fe0-b662-51cde549342a">
+<img width="270" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/794c43db-92ff-4992-a866-5bc1400d1a75">
+<img width="275" alt="image" src="https://github.com/Ulishh/Diseno_de_sistemas_en_chip/assets/105245957/88a0120b-ad14-40a2-b4ff-287bd0ea7165">
+
+### Video
+[Link]
